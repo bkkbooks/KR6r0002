@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0002/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 迦葉結經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T49/T49n2027.xml
+    old_id: T49n2027
+hash: sha256:95938dd6c8a3f0db132394dac7ff7297c468260b254ffd72b388c1d010078d94
