@@ -40,9 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0002_000.yaml, hash: 'sha256:95938dd6c8a3f0db132394dac7ff7297c468260b254ffd72b388c1d010078d94'}
-  - {seq: 1, filename: KR6r0002_001.yaml, hash: 'sha256:eb6f32a5703a5d91c530d07702b8ff17acdb1f1b6b6f833d322608d94cfd00e6'}
+  - {seq: 1, filename: KR6r0002_001.yaml, hash: 'sha256:90d92df090dd8080b977c49ce0e73883e6b07f7a573ef5a21757242f5b78810e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0002_001.markers.yaml, hash: 'sha256:dbe2e6cd6757d7bb49ae8737f17343b5a385decead6b7e2720f1b2b1823bcf04'}
+  - {seq: 0, role: markers, filename: assets/KR6r0002_000.markers.yaml, hash: 'sha256:24a4efd773e63f3a50b460272ed6a3fa52ee1532f6546ee0f0240485db769e94'}
+  - {seq: 1, role: markers, filename: assets/KR6r0002_001.markers.yaml, hash: 'sha256:188f6d6117f5d42f8ba26e438e7eb163b19e765e691f892f853a9a9889a33788'}
 table_of_contents:
 - ref:
     seq: 1
@@ -54,7 +55,4 @@ table_of_contents:
   label: 迦葉結經
   type: juan
   level: 1
-hash: sha256:3f78fbbf144be92cee69a59d6d6aa6022af80363036813b7a0e7445bf0149136
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7f0d752b68e9e46fd9772a900374711a112253ae760c2db376c4dc85bdfb175b
