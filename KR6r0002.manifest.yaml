@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0002/v1
 canonical_location: https://kanripo.org/bkk/KR6r0002/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 迦葉結經
   identifiers:
@@ -40,10 +40,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0002_000.yaml, hash: 'sha256:95938dd6c8a3f0db132394dac7ff7297c468260b254ffd72b388c1d010078d94'}
-  - {seq: 1, filename: KR6r0002_001.yaml, hash: 'sha256:90d92df090dd8080b977c49ce0e73883e6b07f7a573ef5a21757242f5b78810e'}
+  - {seq: 1, filename: KR6r0002_001.yaml, hash: 'sha256:4f5b1aa6551bd53a25f9d8f891e73ce6686c8539d4214c0344c05ab56e7affbe'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6r0002_000.markers.yaml, hash: 'sha256:24a4efd773e63f3a50b460272ed6a3fa52ee1532f6546ee0f0240485db769e94'}
-  - {seq: 1, role: markers, filename: assets/KR6r0002_001.markers.yaml, hash: 'sha256:188f6d6117f5d42f8ba26e438e7eb163b19e765e691f892f853a9a9889a33788'}
+  - {seq: 1, role: markers, filename: assets/KR6r0002_001.markers.yaml, hash: 'sha256:eb457aea151d8a1b6232532fb2d2e7cbf49d0fdc1073f983128bb2fac194fdb9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -55,4 +55,7 @@ table_of_contents:
   label: 迦葉結經
   type: juan
   level: 1
-hash: sha256:7f0d752b68e9e46fd9772a900374711a112253ae760c2db376c4dc85bdfb175b
+hash: sha256:6bad2265c9bd81331796bdbc706bcff8e19cb69ffcce6f2e026ab53512c6fd98
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
